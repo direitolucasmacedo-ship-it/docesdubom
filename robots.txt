@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://docesdubom.vercel.app/sitemap.xml
