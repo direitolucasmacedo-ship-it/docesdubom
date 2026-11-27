@@ -7,6 +7,6 @@ Site institucional da Dubom Doces de Leite (Capelinha-MG, desde 1993).
 - `assets/fotos/`: fotos usadas no site
 - `assets/video/institucional.mp4`: vídeo institucional
 
-Publicado com GitHub Pages (Settings → Pages → Branch `main`, pasta `/root`).
+Publicado na Vercel: https://docesdubom.vercel.app (atualiza sozinho a cada push na branch `main`). Também disponível pelo GitHub Pages.
 
 Para trocar o WhatsApp, edite a linha `const WHATSAPP = "..."` no final do `index.html`.
