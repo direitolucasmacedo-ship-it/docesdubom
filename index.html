@@ -184,7 +184,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,247,236,.92);backdro
 
 /* Eventos */
 .events{background:#fff}
-.event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.event-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .event-card{background:var(--cream);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
 .event-card .img{aspect-ratio:4/3;overflow:hidden}
 .event-card div.body{padding:24px}
@@ -202,6 +202,16 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,247,236,.92);backdro
 .ev-yellow{background:linear-gradient(150deg,#F5C518,#E3A413);color:#1F4D2E}
 .ev-yellow small{background:#1F6B45;color:#fff;padding:4px 12px;border-radius:6px;opacity:1}
 .ev-orange{background:linear-gradient(150deg,var(--orange),var(--red));color:#fff}
+
+/* Linha de produtos */
+.lineup{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.lineup figure{margin:0;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--cream-2)}
+.lineup img{aspect-ratio:1/1}
+.lineup figcaption{padding:14px 16px;font-size:.88rem;color:var(--muted)}
+.lineup figcaption b{display:block;color:var(--brown);font-size:1rem}
+.ingred{margin-top:26px;font-size:.9rem;color:var(--muted);max-width:760px}
+.ingred b{color:var(--brown)}
+@media (max-width:760px){.lineup{grid-template-columns:1fr 1fr}}
 
 /* Feedbacks */
 .feedbacks{background:#fff}
@@ -332,7 +342,7 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
       </div>
     </div>
     <div class="hero-visual reveal">
-      <div class="frame"><img class="photo" src="assets/fotos/hero.jpg" alt="Pacotes de doce de leite Dubom em tablete, sabor tradicional"></div>
+      <div class="frame"><img class="photo" src="assets/fotos/hero.jpg" alt="Linha de doces Dubom: tabletes de 500 g e potes de 540 g sobre mesa de madeira"></div>
       <img class="hero-logo" src="assets/logo.png" alt="">
       <div class="hero-tag">
         <div class="dot">🐄</div>
@@ -355,16 +365,17 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
   <div class="container about-grid">
     <div class="about-photos reveal">
       <figure class="wide"><img class="photo" src="assets/fotos/hd-fabrica.jpg" alt="Vista aérea da fábrica Dubom em Capelinha"><figcaption>Nossa fábrica em Capelinha</figcaption></figure>
-      <figure class="sq"><img class="photo" src="assets/fotos/hd-producao.jpg" alt="Funcionário da Dubom trabalhando no tacho industrial"><figcaption>Produção própria</figcaption></figure>
-      <figure class="sq"><img class="photo" src="assets/fotos/hd-gondola.jpg" alt="Gôndola de supermercado com doces Dubom"><figcaption>Nas prateleiras</figcaption></figure>
+      <figure class="sq"><img class="photo" src="assets/fotos/equipe-1.jpg" alt="Integrante da equipe Dubom Alimentos segurando potes de doce de leite"><figcaption>Nossa equipe</figcaption></figure>
+      <figure class="sq"><img class="photo" src="assets/fotos/equipe-2.jpg" alt="Integrante da equipe Dubom Alimentos segurando potes de 350 g"><figcaption>Feito com carinho</figcaption></figure>
     </div>
     <div class="reveal">
       <span class="eyebrow">Nossa história</span>
       <h2 class="section-title">A nossa história começa com esse sabor.</h2>
       <p>A Dubom nasceu em 1993, em Capelinha, no nordeste de Minas Gerais, com um propósito simples: fazer doce de leite de verdade, no tacho e no ponto certo, do jeito que se faz em casa.</p>
+      <p>E o segredo começa cedo: o leite dos nossos doces é <strong>produzido na nossa própria fazenda</strong>, a Fazenda Terra Nova, em Capelinha.</p>
       <p>Com mais de 30 anos de história, a <strong>Dubom Alimentos</strong> tem fábrica própria, frota própria de entrega e está presente em <strong>mais de 100 cidades</strong>, nas gôndolas de supermercados e lojas parceiras. Mas o segredo continua o mesmo: leite, paciência e carinho em cada pote.</p>
       <div class="values">
-        <div class="value"><i>🥛</i><div><b>Começa no leite</b><span>A base de tudo o que a gente faz.</span></div></div>
+        <div class="value"><i>🥛</i><div><b>Leite da nossa fazenda</b><span>Produzido na Fazenda Terra Nova.</span></div></div>
         <div class="value"><i>🔥</i><div><b>Feito no tacho</b><span>Cozido e mexido sem pressa.</span></div></div>
         <div class="value"><i>🏭</i><div><b>Fábrica própria</b><span>Produção em Capelinha, MG.</span></div></div>
         <div class="value"><i>🚚</i><div><b>Frota própria</b><span>Entregamos em mais de 100 cidades.</span></div></div>
@@ -404,7 +415,7 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
     </div>
     <div class="product-grid">
       <article class="card reveal">
-        <div class="card-img"><img class="photo" src="assets/fotos/hd-pastoso.jpg" alt="Potes de 540 g de doce de leite pastoso Dubom"><span class="tag">Cremoso</span></div>
+        <div class="card-img"><img class="photo" src="assets/fotos/prod-540.jpg" alt="Pote de 540 g de doce de leite pastoso Dubom, sabor tradicional"><span class="tag">Cremoso</span></div>
         <div class="card-body">
           <h3>Doce de Leite Pastoso</h3>
           <p>Cremosidade irresistível para comer de colher, passar no pão, rechear bolos e criar suas receitas. O queridinho da família.</p>
@@ -412,7 +423,7 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
         </div>
       </article>
       <article class="card reveal">
-        <div class="card-img"><img class="photo" src="assets/fotos/hd-tabletes.jpg" alt="Pacotes de doce de leite Dubom em tablete, sabor tradicional"><span class="tag">3 sabores</span></div>
+        <div class="card-img"><img class="photo" src="assets/fotos/prod-tablete.jpg" alt="Pedaços de doce de leite Dubom em tablete saindo do pacote"><span class="tag">3 sabores</span></div>
         <div class="card-body">
           <h3>Doce de Leite em Tablete</h3>
           <p>O clássico mineiro em pedaços, firme por fora e macio por dentro. Perfeito para a lancheira, o café da tarde ou aquela vontade no meio do dia.</p>
@@ -420,6 +431,14 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
         </div>
       </article>
     </div>
+    <h3 class="sub-title reveal">Conheça cada um</h3>
+    <div class="lineup reveal">
+      <figure><img class="photo" src="assets/fotos/prod-540.jpg" alt="Doce de leite pastoso Dubom, pote de 540 g" loading="lazy"><figcaption><b>Pastoso</b>Pote 540 g</figcaption></figure>
+      <figure><img class="photo" src="assets/fotos/prod-350.jpg" alt="Doce de leite pastoso Dubom, pote de 350 g" loading="lazy"><figcaption><b>Pastoso</b>Pote 350 g</figcaption></figure>
+      <figure><img class="photo" src="assets/fotos/prod-coco.jpg" alt="Doce de leite em tablete Dubom com coco natural, 500 g" loading="lazy"><figcaption><b>Tablete com Coco Natural</b>Pacote 500 g</figcaption></figure>
+      <figure><img class="photo" src="assets/fotos/prod-amendoim.jpg" alt="Doce de leite em tablete Dubom com amendoim, 500 g" loading="lazy"><figcaption><b>Tablete com Amendoim</b>Pacote 500 g</figcaption></figure>
+    </div>
+    <p class="ingred reveal"><b>Ingredientes do pastoso:</b> leite padronizado, açúcar, glucose de milho e bicarbonato de sódio. <b>Não contém glúten.</b> Contém lactose. Inspecionado pelo S.I.M. de Capelinha-MG.</p>
   </div>
 </section>
 
@@ -443,7 +462,7 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
 <!-- PROCESSO -->
 <section class="process">
   <div class="container process-grid">
-    <div class="process-photo reveal"><img class="photo" src="assets/fotos/hd-envase.jpg" alt="Doce de leite pastoso sendo envasado no pote"></div>
+    <div class="process-photo reveal"><video class="photo" src="assets/video/doce-queijo.mp4" poster="assets/fotos/doce-queijo-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Doce de leite Dubom sendo servido sobre queijo minas"></video></div>
     <div class="reveal">
       <span class="eyebrow">Como fazemos</span>
       <h2 class="section-title">Do leite ao pote, sem atalhos.</h2>
@@ -509,7 +528,11 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
         <div class="body"><span class="when">Expositor</span><h3>7ª FERAGRO</h3><p>Mais uma edição levando o doce de leite Dubom para produtores, parceiros e famílias de toda a região.</p></div>
       </article>
       <article class="event-card reveal">
-        <div class="img ev ev-orange" role="img" aria-label="Festival Gastronômico e Cultural do Vale do Jequitinhonha 2023"><img src="assets/logo.png" alt=""><b>Festival Gastronômico</b><small>Vale do Jequitinhonha · 2023</small></div>
+        <div class="img"><img class="photo" src="assets/fotos/feragro-6.jpg" alt="Mesa com doces de leite Dubom em tablete no estande da 6ª FERAGRO"></div>
+        <div class="body"><span class="when">Abril de 2023 · Expositor</span><h3>6ª FERAGRO</h3><p>Três dias de feira e degustação dos nossos doces no Parque de Exposições de Capelinha, de 12 a 14 de abril.</p></div>
+      </article>
+      <article class="event-card reveal">
+        <div class="img"><img class="photo" src="assets/fotos/festival.jpg" alt="Cesta de pastéis servida com doce de leite Dubom de 350 g no Festival Gastronômico"></div>
         <div class="body"><span class="when">2023</span><h3>Festival Gastronômico do Vale</h3><p>Presença no Festival Gastronômico e Cultural do Vale do Jequitinhonha, celebrando os sabores da nossa terra.</p></div>
       </article>
     </div>
@@ -578,7 +601,8 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
       <details><summary>Onde posso comprar?</summary><p>Em supermercados e lojas parceiras de mais de 100 cidades, como o Supermercados Farnezze (Nações). Fale com a gente para saber o ponto de venda mais próximo de você.</p></details>
       <details><summary>Vocês vendem para revenda e atacado?</summary><p>Sim! Atendemos supermercados, padarias, empórios e revendedores. Entre em contato para receber a tabela de preços.</p></details>
       <details><summary>Como faço para ser representante?</summary><p>Preencha o formulário escolhendo "Quero ser representante" ou chame no WhatsApp. Nossa equipe retorna com todas as condições.</p></details>
-      <details><summary>Como devo armazenar o doce de leite?</summary><p>Guarde em local seco e arejado. Depois de aberto, mantenha o pote bem fechado e na geladeira. A validade está impressa em cada embalagem.</p></details>
+      <details><summary>Como devo armazenar o doce de leite?</summary><p>Guarde em local seco e arejado. Depois de aberto, o doce de leite pastoso deve ser consumido em até 7 dias, conservado na geladeira. A validade está impressa em cada embalagem.</p></details>
+      <details><summary>O doce de leite Dubom tem glúten ou lactose?</summary><p>Não contém glúten. Como é feito com leite, contém lactose. O pastoso leva apenas leite, açúcar, glucose de milho e bicarbonato de sódio.</p></details>
     </div>
   </div>
 </section>
