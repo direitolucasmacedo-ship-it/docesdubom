@@ -186,6 +186,26 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,247,236,.92);backdro
 .event-card p{color:var(--muted);font-size:.95rem}
 .event-card .when{display:inline-block;font-size:.75rem;font-weight:700;color:var(--red);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
 
+/* Feedbacks */
+.feedbacks{background:#fff}
+.fb-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;-webkit-overflow-scrolling:touch}
+.fb-card{scroll-snap-align:start;background:var(--cream);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;margin:0}
+.fb-card img{aspect-ratio:3/4}
+.fb-card figcaption{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px}
+.fb-card q{font-family:"Fraunces",serif;font-size:1.08rem;line-height:1.3;color:var(--brown)}
+.fb-card span{font-size:.8rem;font-weight:700;color:var(--orange);letter-spacing:.06em;text-transform:uppercase}
+.fb-quote{background:linear-gradient(135deg,var(--red),var(--orange));justify-content:center}
+.fb-quote q{color:#fff;font-size:1.45rem}
+.fb-quote span{color:#FFE2CC}
+.sub-title{font-size:1.6rem;margin:56px 0 22px}
+.sponsor-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.sponsor{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;background:var(--cream);border-radius:var(--radius);padding:16px}
+.sponsor img{aspect-ratio:9/16;border-radius:14px}
+.sponsor h3{font-size:1.3rem;margin:6px 0}
+.sponsor p{color:var(--muted);font-size:.95rem}
+.sponsor .when{font-size:.75rem;font-weight:700;color:var(--red);letter-spacing:.08em;text-transform:uppercase}
+@media (max-width:760px){.sponsor-grid{grid-template-columns:1fr}.sponsor{grid-template-columns:110px 1fr}}
+
 /* Instagram */
 .insta-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:40px}
 .insta-grid a{aspect-ratio:3/4;border-radius:16px;overflow:hidden;position:relative;display:block}
@@ -405,8 +425,8 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
     <div class="recipes-grid">
       <a class="recipe reveal" href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/canudinhos.jpg" alt="Canudinhos recheados com doce de leite"><div><b>Canudinhos recheados</b><span>Receita no Instagram →</span></div></a>
       <a class="recipe reveal" href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/drink.jpg" alt="Drink cremoso de doce de leite"><div><b>Drink de doce de leite</b><span>Receita no Instagram →</span></div></a>
-      <a class="recipe reveal" href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/morangos.jpg" alt="Morangos com doce de leite Dubom"><div><b>Morango com doce de leite</b><span>Receita no Instagram →</span></div></a>
-      <a class="recipe reveal" href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/calda.jpg" alt="Doce de leite cremoso escorrendo da colher"><div><b>Pudim de doce de leite</b><span>Receita no Instagram →</span></div></a>
+      <a class="recipe reveal" href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/rec-torta-bis.jpg" alt="Pote de doce de leite Dubom e biscoitos Bis para torta"><div><b>Torta de Bis com doce de leite</b><span>Ideia de cliente 💛</span></div></a>
+      <a class="recipe reveal" href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/rec-panqueca.jpg" alt="Panqueca de banana com doce de leite Dubom"><div><b>Panqueca de banana com doce de leite</b><span>Ideia de cliente 💛</span></div></a>
     </div>
   </div>
 </section>
@@ -484,6 +504,37 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
         <div class="body"><span class="when">2023</span><h3>Festival Gastronômico do Vale</h3><p>Presença no Festival Gastronômico e Cultural do Vale do Jequitinhonha, celebrando os sabores da nossa terra.</p></div>
       </article>
     </div>
+    <h3 class="sub-title reveal">Também apoiamos</h3>
+    <div class="sponsor-grid">
+      <article class="sponsor reveal">
+        <img class="photo" src="assets/fotos/pat-copa.jpg" alt="Cartaz da Copa CristauLat de Pênaltis com a Doces Dubom como patrocinadora">
+        <div><span class="when">Patrocinador</span><h3>Copa CristauLat de Pênaltis</h3><p>Apoiamos o esporte da região: a Doces Dubom é patrocinadora da Copa CristauLat de Pênaltis, edição após edição.</p></div>
+      </article>
+      <article class="sponsor reveal">
+        <img class="photo" src="assets/fotos/pat-feijoada.jpg" alt="Cartaz da XVIII Feijoada do Bode 2026 com a Doces Dubom como patrocinadora">
+        <div><span class="when">Patrocinador · 2026</span><h3>XVIII Feijoada do Bode</h3><p>Orgulho de adoçar uma das festas mais tradicionais da região como patrocinadora oficial.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FEEDBACKS -->
+<section id="feedbacks" class="feedbacks">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:36px">
+      <span class="eyebrow">Feedbacks</span>
+      <h2 class="section-title">Quem prova, aprova.</h2>
+      <p class="lead">Fotos e recados de clientes que marcam a Dubom no Instagram. Feedback que a gente gosta! 🧡</p>
+    </div>
+    <div class="fb-row reveal">
+      <figure class="fb-card"><img class="photo" src="assets/fotos/cli-viciada.jpg" alt="Foto de cliente com doce de leite Dubom" loading="lazy"><figcaption><q>100% viciada nisso aqui.</q><span>Doce de leite com pão e café</span></figcaption></figure>
+      <figure class="fb-card"><img class="photo" src="assets/fotos/cli-rapa-tacho.jpg" alt="Foto de cliente com doce de leite Dubom" loading="lazy"><figcaption><q>Presente bom é esse! Rapa do tacho de doce de leite.</q><span>Ganhou de presente</span></figcaption></figure>
+      <figure class="fb-card"><img class="photo" src="assets/fotos/cli-saudade.jpg" alt="Foto de cliente com doce de leite Dubom" loading="lazy"><figcaption><q>Pra matar a saudade do meu interior, Dubom adoçando o meu final de semana.</q><span>Saudade de Minas</span></figcaption></figure>
+      <figure class="fb-card"><img class="photo" src="assets/fotos/cli-melhor.jpg" alt="Foto de cliente com doce de leite Dubom" loading="lazy"><figcaption><q>O melhor do Brasil! Já almoço pensando na colherzinha de sobremesa.</q><span>Sobremesa garantida</span></figcaption></figure>
+      <figure class="fb-card"><img class="photo" src="assets/fotos/cli-estoque.jpg" alt="Foto de cliente com doce de leite Dubom" loading="lazy"><figcaption><q>Estoque garantido do melhor doce da região!</q><span>Despensa abastecida</span></figcaption></figure>
+      <figure class="fb-card"><img class="photo" src="assets/fotos/cli-alem.jpg" alt="Foto de cliente com doce de leite Dubom" loading="lazy"><figcaption><q>Bom não, além!</q><span>Levou na viagem</span></figcaption></figure>
+      <figure class="fb-card fb-quote"><figcaption><q>Nós compramos uma caixa pra dar de lembrança pros clientes... Metade da caixa a gente comeu, kkkkkk</q><span>Mensagem de cliente</span></figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -496,10 +547,10 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
     <div class="insta-grid reveal">
       <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/linha-produtos.jpg" alt="Linha de produtos Dubom"></a>
       <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/kids.jpg" alt="Dubom Kids"></a>
-      <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/cremosidade.jpg" alt="Cremosidade irresistível"></a>
-      <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/feira.jpg" alt="Dubom na feira"></a>
-      <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/pote-350.jpg" alt="Pote de 350 g"></a>
-      <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/sobremesas.jpg" alt="Sobremesas com Dubom"></a>
+      <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/ig-tabletes.jpg" alt="Pacote de doce de leite Dubom na mão"></a>
+      <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/ig-carro.jpg" alt="Compras de doces Dubom"></a>
+      <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/ig-potes.jpg" alt="Potes de doce de leite Dubom"></a>
+      <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener"><img class="photo" src="assets/fotos/ig-geladeira.jpg" alt="Estoque de Dubom na geladeira"></a>
     </div>
     <a href="https://www.instagram.com/dubomdoce/" target="_blank" rel="noopener" class="btn btn-primary reveal" style="margin-top:36px">Seguir @dubomdoce</a>
   </div>
