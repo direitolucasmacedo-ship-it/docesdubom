@@ -215,6 +215,13 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,247,236,.92);backdro
 .ingred b{color:var(--brown)}
 @media (max-width:760px){.lineup{grid-template-columns:1fr 1fr}}
 
+/* Caixas para revenda */
+.boxes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:4px 0 10px}
+.boxes figure{margin:0;border-radius:14px;overflow:hidden;position:relative;border:3px solid rgba(255,255,255,.6)}
+.boxes img{aspect-ratio:1/1}
+.boxes figcaption{position:absolute;left:6px;bottom:6px;right:6px;width:fit-content;background:rgba(255,255,255,.92);color:var(--brown);font-size:.68rem;font-weight:700;padding:3px 8px;border-radius:999px;line-height:1.3}
+.panel-b .boxes-note{font-size:.9rem;opacity:.92;margin-bottom:22px}
+
 /* Representantes */
 .reps{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:18px;padding:18px 20px;margin-bottom:24px;display:grid;gap:10px}
 .reps b{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
@@ -513,6 +520,13 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
           <li>Atendimento direto com a fábrica</li>
           <li>Presença em feiras e nas redes sociais</li>
         </ul>
+        <div class="boxes">
+          <figure><img class="photo" src="assets/fotos/caixa-tradicional.jpg" alt="Caixa Doces Dubom com pacotes de doce de leite em tablete tradicional" loading="lazy"><figcaption>Tablete tradicional</figcaption></figure>
+          <figure><img class="photo" src="assets/fotos/caixa-coco.jpg" alt="Caixa Doces Dubom com pacotes de doce de leite com coco natural" loading="lazy"><figcaption>Tablete com coco</figcaption></figure>
+          <figure><img class="photo" src="assets/fotos/caixa-amendoim.jpg" alt="Caixa Doces Dubom com pacotes de doce de leite com amendoim" loading="lazy"><figcaption>Tablete com amendoim</figcaption></figure>
+          <figure><img class="photo" src="assets/fotos/caixa-pote-350.jpg" alt="Caixa Doces Dubom com potes de doce de leite pastoso de 350 g" loading="lazy"><figcaption>Pastoso 350 g</figcaption></figure>
+        </div>
+        <p class="boxes-note">Entregamos em caixas Doces Dubom, embaladas com cuidado e prontas para o seu estoque.</p>
         <div class="reps">
           <b>Representantes oficiais</b>
           <a href="https://wa.me/5533998465393?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Doces%20Dubom." target="_blank" rel="noopener">💬 <span><span class="rn">Bruna de Oliveira</span>(33) 99846-5393</span></a>
