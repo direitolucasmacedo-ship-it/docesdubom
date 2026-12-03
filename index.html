@@ -215,6 +215,24 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,247,236,.92);backdro
 .ingred b{color:var(--brown)}
 @media (max-width:760px){.lineup{grid-template-columns:1fr 1fr}}
 
+/* Lista de estabelecimentos */
+.pdv{margin-top:36px;background:#fff;border-radius:var(--radius);padding:32px;box-shadow:var(--shadow)}
+.pdv-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:20px}
+.pdv-head h3{font-size:1.7rem;margin-bottom:6px}
+.pdv-head p{color:var(--muted)}
+#pdv-busca{flex:1;min-width:240px;max-width:380px;padding:14px 18px;border-radius:999px;border:1.5px solid var(--cream-2);background:var(--cream);font:inherit;color:var(--ink)}
+#pdv-busca:focus{outline:none;border-color:var(--orange)}
+.pdv-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;align-items:start}
+.city{background:var(--cream);border-radius:16px;padding:0;margin:0;box-shadow:none}
+.city summary{padding:16px 18px;font-weight:700;color:var(--brown);display:flex;align-items:center;gap:10px}
+.city summary small{margin-left:auto;margin-right:8px;font-weight:500;font-size:.8rem;color:var(--muted)}
+.city ul{list-style:none;padding:0 18px 14px;display:grid;gap:10px}
+.city li{background:#fff;border-radius:12px;padding:10px 14px}
+.city li b{display:block;color:var(--brown);font-size:.95rem}
+.city li span{font-size:.85rem;color:var(--muted)}
+.pdv-empty{margin-top:14px;color:var(--muted)}
+@media (max-width:760px){.pdv{padding:22px 16px}.pdv-list{grid-template-columns:1fr}}
+
 /* Caixas para revenda */
 .boxes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:4px 0 10px}
 .boxes figure{margin:0;border-radius:14px;overflow:hidden;position:relative;border:3px solid rgba(255,255,255,.6)}
@@ -391,7 +409,7 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
       <h2 class="section-title">A nossa história começa com esse sabor.</h2>
       <p>Doces Dubom nasceu em 1993, em Capelinha, no nordeste de Minas Gerais, com um propósito simples: fazer doce de leite de verdade, no tacho e no ponto certo, do jeito que se faz em casa.</p>
       <p>E o segredo começa cedo: o leite dos nossos doces é <strong>produzido na nossa própria fazenda</strong>, a Fazenda Bom Sucesso, em Capelinha.</p>
-      <p>Com mais de 30 anos de história, a <strong>Dubom Alimentos</strong> tem fábrica própria, frota própria de entrega e está presente em <strong>mais de 100 cidades</strong>, nas gôndolas de supermercados e lojas parceiras. Mas o segredo continua o mesmo: leite, paciência e carinho em cada pote.</p>
+      <p>Com mais de 30 anos de história, a <strong>Dubom Alimentos</strong> tem fábrica própria, frota própria de entrega e está presente em <strong>mais de 100 cidades</strong>, nas gôndolas de estabelecimentos parceiros. Mas o segredo continua o mesmo: leite, paciência e carinho em cada pote.</p>
       <div class="values">
         <div class="value"><i>🥛</i><div><b>Leite da nossa fazenda</b><span>Produzido na Fazenda Bom Sucesso.</span></div></div>
         <div class="value"><i>🔥</i><div><b>Feito no tacho</b><span>Cozido e mexido sem pressa.</span></div></div>
@@ -501,14 +519,14 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
     <div class="reveal" style="margin-bottom:44px">
       <span class="eyebrow">Onde encontrar</span>
       <h2 class="section-title">O que não pode faltar no seu carrinho.</h2>
-      <p class="lead">Com frota própria, levamos Doces Dubom a supermercados e lojas de <strong>mais de 100 cidades</strong>. Quer levar Doces Dubom para o seu negócio? Seja um parceiro.</p>
+      <p class="lead">Com frota própria, levamos Doces Dubom a estabelecimentos de <strong>mais de 100 cidades</strong>. Quer levar Doces Dubom para o seu negócio? Seja um parceiro.</p>
     </div>
     <div class="where-grid">
       <div class="panel panel-a reveal">
         <h3>Pontos de venda</h3>
-        <p>Alguns lugares onde você encontra os nossos doces <span class="soon">Lista em atualização</span></p>
-        <div class="shelf"><img class="photo" src="assets/fotos/hd-gondola.jpg" alt="Doces Dubom na gôndola do supermercado"><div><b>Supermercados Farnezze · Nações</b><span>Capelinha-MG. Doces Dubom com preços especiais esperando por você!</span></div></div>
-        <div class="shelf"><img class="photo" src="assets/fotos/produtos-mesa.jpg" alt="Doces Dubom da parceira Temperos Vosale"><div><b>Temperos Vosale · parceira</b><span>Parceira na distribuição: ajuda a levar Doces Dubom até os supermercados.</span></div></div>
+        <p>Doces Dubom está nas gôndolas de estabelecimentos de várias cidades de Minas Gerais e da Bahia.</p>
+        <a class="shelf" href="#estabelecimentos" style="text-decoration:none;color:inherit"><img class="photo" src="assets/fotos/hd-gondola.jpg" alt="Doces Dubom na gôndola de um estabelecimento parceiro"><div><b>60 estabelecimentos · 18 cidades</b><span>Veja a lista completa com endereços logo abaixo ↓</span></div></a>
+        <div class="shelf"><img class="photo" src="assets/fotos/produtos-mesa.jpg" alt="Doces Dubom da parceira Temperos Vosale"><div><b>Temperos Vosale · parceira</b><span>Parceira na distribuição: ajuda a levar Doces Dubom até os estabelecimentos.</span></div></div>
         <div class="shelf"><img class="photo" src="assets/fotos/hd-van.jpg" alt="Van de entregas da Dubom"><div><b>Frota própria</b><span>Entregas regulares em mais de 100 cidades.</span></div></div>
         <a href="#contato" class="btn btn-primary" style="margin-top:10px">Não achou perto de você? Fale com a gente</a>
       </div>
@@ -537,6 +555,34 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
         </div>
         <a href="#contato" class="btn btn-light" data-assunto="Quero ser representante">Quero ser parceiro</a>
       </div>
+    </div>
+    <!-- LISTA DE ESTABELECIMENTOS -->
+    <div class="pdv reveal" id="estabelecimentos">
+      <div class="pdv-head">
+        <div><h3>Encontre Doces Dubom perto de você</h3><p>60 estabelecimentos em 18 cidades. Toque na sua cidade para ver os endereços.</p></div>
+        <input type="search" id="pdv-busca" placeholder="Busque sua cidade ou estabelecimento" aria-label="Buscar cidade ou estabelecimento">
+      </div>
+      <div class="pdv-list">
+      <details class="city"><summary>Capelinha-MG<small>11 estabelecimentos</small></summary><ul><li><b>Ideal Supermercados</b><span>R. Belo Horizonte, 256 · Maria Lúcia</span></li><li><b>Shopvale Supermercados</b><span>R. Arlindo José de Oliveira, 875 · Acácias</span></li><li><b>Shop Supermercado</b><span>R. José Domingues Rocha, 477 · Maria Lúcia</span></li><li><b>Supermercado Farnezze</b><span>Av. Antártida, 8 · Nações</span></li><li><b>Supermercado Farnezze</b><span>R. das Flores, 587 · Centro</span></li><li><b>Supermercado Farnezze</b><span>R. Carlos Prates, 545 · Planalto</span></li><li><b>Supermercado Economais</b><span>Av. Cloves Pimenta, 53 · Centro</span></li><li><b>Supermercado José Silva</b><span>Av. Cloves Pimenta, 40 · Centro</span></li><li><b>Empreendimentos de Alimentos Jardim</b><span>R. Topázio, 261 · Vista Alegre</span></li><li><b>Casa de Carnes Acácias</b><span>R. Doutor Hermelindo, 761 · Buracão</span></li><li><b>Village Churrascaria e Choperia</b><span>R. Estados Unidos, 205 · Jardim Aeroporto</span></li></ul></details>
+      <details class="city"><summary>Turmalina-MG<small>12 estabelecimentos</small></summary><ul><li><b>Irmãos Godinho Supermercado</b><span>Pça. Horácio Viana, 222 · Centro</span></li><li><b>Irmãos Godinho Supermercado</b><span>R. Arara Azul, 195 · Nova Turmalina</span></li><li><b>Irmãos Godinho Supermercado</b><span>Av. Amazonas, 540 · São João Batista</span></li><li><b>Supermercado José Silva</b><span>Av. Lauro Machado, 502 · Centro</span></li><li><b>Supermercado José Silva</b><span>R. das Rodas, 211 · Manga da Roda</span></li><li><b>Supermercado José Silva</b><span>R. Maranhão, 425 · Centro</span></li><li><b>AEL Cerradão Supermercado</b><span>Av. do Contorno, 177 · Distrito Industrial</span></li><li><b>GDL Supermercado</b><span>R. Caçaratiba, 150 · Centro</span></li><li><b>Supermercado da Viúva</b><span>R. Caçaratiba, 121 · Centro</span></li><li><b>Comercial Lima e Lopes</b><span>R. Tira Barbosa, 208 · Caxambu</span></li><li><b>Comercial Cordeiro e Silva</b><span>R. Bahia, 114 · São João Batista</span></li><li><b>Restaurante e Lanchonete Vicente Francisco</b><span>Rodovia BR-367 · Caçaratiba</span></li></ul></details>
+      <details class="city"><summary>Minas Novas-MG<small>4 estabelecimentos</small></summary><ul><li><b>Supermercado Kátia e Karla</b><span>Av. Israel Pinheiro, 96 · Saudade</span></li><li><b>Supermercado José Silva</b><span>R. Delfim Moreira, 455 · Centro</span></li><li><b>Supermercado Barroso e Souza</b><span>Pça. Olegário Maciel, 6 · Centro</span></li><li><b>Comercial Fernandes &amp; Fernandes</b><span>R. Inocêncio Leite, 40 · Centro</span></li></ul></details>
+      <details class="city"><summary>Itamarandiba-MG<small>5 estabelecimentos</small></summary><ul><li><b>Hipermercado Macol</b><span>R. Tiradentes, 60 · Centro</span></li><li><b>Supermercados Oliveira e Arantes</b><span>R. Jurema, 29 · Centro</span></li><li><b>Supermercados Oliveira e Arantes</b><span>Pça. dos Agricultores, 164 · Centro</span></li><li><b>Supermercados Oliveira e Arantes</b><span>R. Espírito Santo, 208 · São Geraldo</span></li><li><b>Mercearia São Paulo</b><span>R. São Paulo, 13 · São Geraldo</span></li></ul></details>
+      <details class="city"><summary>Araçuaí-MG<small>7 estabelecimentos</small></summary><ul><li><b>Aracenter Supermercado</b><span>Pça. Manoel Fulgêncio, 74 · Centro</span></li><li><b>Supermercados Servia</b><span>R. José Antônio, 230 · Centro</span></li><li><b>Supermercado Matos</b><span>R. José Antônio Araújo, 667 · Vila Magnólia</span></li><li><b>Rivelino Supermercados</b><span>R. José Antônio Araújo, 418 · Centro</span></li><li><b>Supermercado A &amp; E</b><span>R. José Antônio Araújo, 330 · Centro</span></li><li><b>Fonseca Supermercado</b><span>Pça. Prefeito Franklin Fulgêncio, 256 · Canoeiros</span></li><li><b>Supermercado P &amp; F</b><span>R. Prefeito Franklin Fulgêncio, 508 · Canoeiros</span></li></ul></details>
+      <details class="city"><summary>Teófilo Otoni-MG<small>5 estabelecimentos</small></summary><ul><li><b>Hipermercado Tia Teca</b><span>Av. Alfredo Sá, 2225 · Jardim das Acácias</span></li><li><b>Hipermercado Tia Teca</b><span>Av. Sidônio Otoni, 1725 · Joaquim Pedrosa</span></li><li><b>Hipermercado Tia Teca</b><span>R. Moacir Ramalho, 293 · São Cristóvão</span></li><li><b>Hipermercado Tia Teca</b><span>R. Altamiro Nunes Leite, 615 · Vila Barreiros</span></li><li><b>Supermercado Universal</b><span>R. Engenheiro Argolo, 194 · Centro</span></li></ul></details>
+      <details class="city"><summary>Salinas-MG<small>3 estabelecimentos</small></summary><ul><li><b>Salicenter Supermercado</b><span>Av. Maroto Ferreira, 102 · Santa Maria</span></li><li><b>Supermercado Só Festa</b><span>R. Abdenago Lisboa, 467 · Raquel</span></li><li><b>Mercearia Zu e JVL</b><span>Av. Antônio Carlos, 907 · São Geraldo</span></li></ul></details>
+      <details class="city"><summary>Berilo-MG<small>2 estabelecimentos</small></summary><ul><li><b>Supermercado Martucheli</b><span>R. Coronel Amaral, 64 · Centro</span></li><li><b>Supermercado Paizão</b><span>Pça. Dr. Antônio Carlos, 102 · Centro</span></li></ul></details>
+      <details class="city"><summary>Virgem da Lapa-MG<small>1 estabelecimento</small></summary><ul><li><b>Pezim Supermercado</b><span>R. Afonso Cesário, 48 · Centro</span></li></ul></details>
+      <details class="city"><summary>Jenipapo de Minas-MG<small>1 estabelecimento</small></summary><ul><li><b>Supermercado Servia</b><span>Pça. Bom Pai, 100 · Centro</span></li></ul></details>
+      <details class="city"><summary>Leme do Prado-MG<small>1 estabelecimento</small></summary><ul><li><b>Supermercado Bom Preço de Acauã</b><span>R. Turmalina, 135 · Acauã</span></li></ul></details>
+      <details class="city"><summary>José Gonçalves de Minas-MG<small>1 estabelecimento</small></summary><ul><li><b>Roxo Supermercado</b><span>R. Afonso Caldeira, 53 · Centro</span></li></ul></details>
+      <details class="city"><summary>São Sebastião do Maranhão-MG<small>1 estabelecimento</small></summary><ul><li><b>Franmak Supermercado</b><span>R. Cônego Lafaiete, 510 · Centro</span></li></ul></details>
+      <details class="city"><summary>Padre Paraíso-MG<small>1 estabelecimento</small></summary><ul><li><b>Supermercado A &amp; E</b><span>Av. Minas Gerais, 954 · Centro</span></li></ul></details>
+      <details class="city"><summary>Rio Pardo de Minas-MG<small>1 estabelecimento</small></summary><ul><li><b>Supermercado Só Festa</b><span>Av. Domingos Português, 538 · Centro</span></li></ul></details>
+      <details class="city"><summary>Mato Verde-MG<small>1 estabelecimento</small></summary><ul><li><b>Supermercado Só Festa</b><span>Av. Arlindo Lopes de Oliveira, 90 · Centro</span></li></ul></details>
+      <details class="city"><summary>São João do Paraíso-MG<small>1 estabelecimento</small></summary><ul><li><b>Supermercado Só Festa</b><span>R. Bertolino Cruz, 450 · Centro</span></li></ul></details>
+      <details class="city"><summary>Porto Seguro-BA<small>2 estabelecimentos</small></summary><ul><li><b>Frossard Supermercado</b><span>Av. Beira Mar, 2000A · Taperapuan</span></li><li><b>Piccolina Comercial de Alimentos</b><span>R. do Telégrafo, 2155 · Taperapuan</span></li></ul></details>
+      </div>
+      <p class="pdv-empty" hidden>Ainda não estamos aí. <a href="#contato">Fale com a gente</a> e peça Doces Dubom no seu mercado!</p>
     </div>
   </div>
 </section>
@@ -629,8 +675,8 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
     </div>
     <div class="reveal">
       <details open><summary>Quais produtos Doces Dubom fabrica?</summary><p>Doce de leite pastoso (potes de 540 g e 350 g) e doce de leite em tablete (pacotes de 500 g nos sabores tradicional, com amendoim e com coco natural).</p></details>
-      <details><summary>Onde posso comprar?</summary><p>Em supermercados e lojas parceiras de mais de 100 cidades, como o Supermercados Farnezze (Nações). Fale com a gente para saber o ponto de venda mais próximo de você.</p></details>
-      <details><summary>Vocês vendem para revenda e atacado?</summary><p>Sim! Atendemos supermercados, padarias, empórios e revendedores. Entre em contato para receber a tabela de preços.</p></details>
+      <details><summary>Onde posso comprar?</summary><p>Em estabelecimentos parceiros de várias cidades. Veja a <a href="#estabelecimentos">lista completa com endereços</a> na seção "Onde encontrar". Não achou a sua cidade? Fale com a gente.</p></details>
+      <details><summary>Vocês vendem para revenda e atacado?</summary><p>Sim! Atendemos estabelecimentos como mercados, padarias, empórios e revendedores. Entre em contato para receber a tabela de preços.</p></details>
       <details><summary>Como faço para ser representante?</summary><p>Preencha o formulário escolhendo "Quero ser representante" ou chame no WhatsApp. Nossa equipe retorna com todas as condições.</p></details>
       <details><summary>Como devo armazenar o doce de leite?</summary><p>Guarde em local seco e arejado. Depois de aberto, o doce de leite pastoso deve ser consumido em até 7 dias, conservado na geladeira. A validade está impressa em cada embalagem.</p></details>
       <details><summary>O doce de leite Doces Dubom tem glúten ou lactose?</summary><p>Não contém glúten. Como é feito com leite, contém lactose. O pastoso leva apenas leite, açúcar, glucose de milho e bicarbonato de sódio.</p></details>
@@ -715,6 +761,19 @@ document.getElementById("form-contato").addEventListener("submit", e => {
 
 const vid = document.getElementById("vid"), vplay = document.querySelector(".vplay");
 vplay.addEventListener("click", () => { vid.controls = true; vid.play(); vplay.remove(); });
+
+const busca = document.getElementById("pdv-busca");
+const norm = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+busca.addEventListener("input", () => {
+  const q = norm(busca.value.trim()); let any = false;
+  document.querySelectorAll(".city").forEach(c => {
+    const cityHit = norm(c.querySelector("summary").textContent).includes(q);
+    let n = 0;
+    c.querySelectorAll("li").forEach(li => { const ok = !q || cityHit || norm(li.textContent).includes(q); li.hidden = !ok; if (ok) n++; });
+    c.hidden = n === 0; if (q && n) c.open = true; if (n) any = true;
+  });
+  document.querySelector(".pdv-empty").hidden = any;
+});
 
 const io = new IntersectionObserver(es => es.forEach(en => {
   if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
