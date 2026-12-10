@@ -335,10 +335,72 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
   .badge-row{gap:20px}
   .badge-row strong{font-size:1.6rem}
 }
+
+/* ===== EDIÇÃO DE NATAL (remover depois das festas) ===== */
+.natal{--xm-green:#0F2A1F;--xm-green-2:#173D2D;--xm-gold:#D4AE63;--xm-gold-2:#F2D79B;--xm-cream:#FBF3E4}
+.xm-bar{background:var(--xm-green);color:#E9DFC9;font-size:.82rem;letter-spacing:.04em;display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
+.xm-bar span{color:var(--xm-gold);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.72rem}
+.xm-bar i{width:4px;height:4px;border-radius:50%;background:var(--xm-gold)}
+.xm-bar a{color:var(--xm-gold-2);text-decoration:none;border-bottom:1px solid rgba(212,174,99,.5);margin-left:4px}
+.natal .xm-nav{color:var(--xm-green)!important;font-weight:700!important;position:relative}
+.natal .xm-nav::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--xm-gold);border-radius:2px}
+.natal .hero{background:radial-gradient(900px 520px at 80% 20%,rgba(212,174,99,.20),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(23,61,45,.9),transparent 70%),linear-gradient(160deg,#143628 0%,var(--xm-green) 70%)}
+.natal .hero h1{color:var(--xm-cream)}
+.natal .hero h1 em{color:var(--xm-gold);font-style:italic}
+.natal .hero .lead{color:#C9D6CC}
+.natal .hero .badge-row div{color:#9FB5A6}
+.natal .hero .badge-row strong{color:var(--xm-gold-2)}
+.xm-eyebrow{color:var(--xm-gold)!important;display:inline-flex;align-items:center;gap:12px}
+.xm-eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.natal .hero .btn-primary{background:var(--xm-gold);color:#1B140B;box-shadow:0 14px 30px -12px rgba(212,174,99,.6)}
+.natal .hero .btn-primary:hover{background:var(--xm-gold-2)}
+.natal .hero .btn-ghost{color:var(--xm-cream);border-color:rgba(242,215,155,.55)}
+.natal .hero-visual .frame{border:1px solid rgba(212,174,99,.7);padding:10px;background:rgba(255,255,255,.04);box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.natal .hero-visual .frame img{border-radius:210px 210px 14px 14px}
+.natal .hero-logo{box-shadow:0 0 0 3px var(--xm-green),0 0 0 4px var(--xm-gold),0 20px 40px -14px rgba(0,0,0,.6)}
+.natal .hero-tag{background:rgba(15,42,31,.72);backdrop-filter:blur(10px);border:1px solid rgba(212,174,99,.45);box-shadow:0 20px 40px -18px rgba(0,0,0,.6)}
+.natal .hero-tag b{color:var(--xm-cream);font-family:"Fraunces",serif;font-size:1.05rem}
+.natal .hero-tag span{color:var(--xm-gold-2)}
+.xm-dot{background:transparent!important;border:1px solid var(--xm-gold)}
+.xm-dot svg,.xm-spark svg{width:100%;height:100%;fill:var(--xm-gold)}
+.xm-dot svg{width:18px;height:18px}
+.xm-spark{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.xm-spark i{position:absolute;opacity:.0;animation:twinkle 4.5s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.6) rotate(0)}50%{opacity:.85;transform:scale(1) rotate(45deg)}}
+.natal .hero .container{position:relative;z-index:1}
+.natal .drip{color:var(--xm-green)}
+.natal .ribbon{background:var(--xm-green);border-top:1px solid rgba(212,174,99,.35);border-bottom:1px solid rgba(212,174,99,.35)}
+.natal .ribbon-track{color:var(--xm-gold-2)}
+.natal .ribbon-track span::after{color:var(--xm-gold)}
+.xm{position:relative;overflow:hidden;background:radial-gradient(800px 500px at 100% 0%,rgba(212,174,99,.16),transparent 60%),linear-gradient(200deg,#143628,var(--xm-green))}
+.xm h2{color:var(--xm-cream)}.xm h2 em{color:var(--xm-gold);font-style:italic}
+.xm .lead{color:#C9D6CC}
+.xm-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.xm-list{list-style:none;margin:30px 0 34px;border-top:1px solid rgba(212,174,99,.3)}
+.xm-list li{display:grid;grid-template-columns:56px 1fr;gap:10px;padding:18px 0;border-bottom:1px solid rgba(212,174,99,.3);color:#C9D6CC;font-size:.97rem}
+.xm-list span{font-family:"Fraunces",serif;font-size:1.5rem;color:var(--xm-gold);line-height:1.1}
+.xm-list b{display:block;color:var(--xm-cream);font-size:1.08rem;margin-bottom:2px}
+.xm-btn{background:var(--xm-gold);color:#1B140B;box-shadow:0 14px 30px -12px rgba(212,174,99,.55)}
+.xm-btn:hover{background:var(--xm-gold-2)}
+.xm-collage{position:relative;height:560px}
+.xm-collage figure{position:absolute;margin:0;overflow:hidden;border-radius:18px;border:1px solid rgba(212,174,99,.6);padding:8px;background:rgba(255,255,255,.04);box-shadow:0 30px 60px -24px rgba(0,0,0,.7)}
+.xm-collage figure img{border-radius:12px}
+.xm-collage .c1{left:0;top:0;width:58%;height:78%;border-radius:200px 200px 18px 18px}
+.xm-collage .c1 img{border-radius:190px 190px 12px 12px}
+.xm-collage .c2{right:0;top:8%;width:38%;height:38%}
+.xm-collage .c3{right:4%;bottom:0;width:46%;height:48%}
+.xm-tag{position:absolute;left:8%;bottom:4%;background:var(--xm-cream);color:var(--brown);border-radius:12px;padding:16px 22px 16px 34px;box-shadow:0 20px 40px -16px rgba(0,0,0,.6);transform:rotate(-4deg)}
+.xm-tag::before{content:"";position:absolute;left:12px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;border:2px solid var(--xm-gold)}
+.xm-tag small{display:block;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:#9A7A3F;font-weight:700}
+.xm-tag b{font-family:"Fraunces",serif;font-size:1.15rem;line-height:1.2}
+@media (max-width:960px){.xm-grid{grid-template-columns:1fr;gap:40px}.xm-collage{height:420px}.xm-bar{font-size:.76rem;gap:8px}}
+@media (max-width:600px){.xm-bar a,.xm-bar i{display:none}.xm-bar{font-size:.72rem}.xm-collage{height:340px}.xm-tag{padding:12px 16px 12px 28px}.xm-tag b{font-size:1rem}}
+@media (prefers-reduced-motion:reduce){.xm-spark i{animation:none;opacity:.5}}
 </style>
 </head>
-<body>
+<body class="natal">
 
+<div class="xm-bar"><span>Edição de Natal</span><i></i>Presenteie com o sabor de Minas<a href="#natal">Ver ideias</a></div>
 <header>
   <div class="container nav">
     <a href="#inicio" class="brand" aria-label="Doces Dubom, início">
@@ -348,6 +410,7 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
     <button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="menu">
       <li><a href="#sobre">Nossa história</a></li>
+      <li><a href="#natal" class="xm-nav">Natal</a></li>
       <li><a href="#video">Vídeo</a></li>
       <li><a href="#produtos">Produtos</a></li>
       <li><a href="#receitas">Receitas</a></li>
@@ -364,12 +427,12 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
 <section class="hero" id="inicio">
   <div class="container hero-grid">
     <div class="reveal">
-      <span class="eyebrow">Doces de leite · Capelinha, MG</span>
-      <h1>Desde 1993 <em>adoçando</em> o seu dia.</h1>
+      <span class="eyebrow xm-eyebrow">Edição de Natal · 2026</span>
+      <h1>Desde 1993 adoçando o seu <em>Natal</em>.</h1>
       <p class="lead">Doce de leite pastoso e em tablete, feito no tacho na nossa fábrica em Capelinha, no Vale do Jequitinhonha, e levado pela nossa frota a dezenas de cidades de Minas Gerais. Sabor mineiro que lembra casa.</p>
       <div class="hero-ctas">
         <a href="#produtos" class="btn btn-primary">Conheça nossos doces</a>
-        <a href="#onde-comprar" class="btn btn-ghost">Onde encontrar</a>
+        <a href="#natal" class="btn btn-ghost">Ideias de Natal</a>
       </div>
       <div class="badge-row">
         <div><strong>1993</strong>ano de fundação</div>
@@ -381,18 +444,19 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
       <div class="frame"><img class="photo" src="assets/fotos/hero.jpg" alt="Linha de doces Dubom: tabletes de 500 g e potes de 540 g sobre mesa de madeira"></div>
       <img class="hero-logo" src="assets/logo.png" alt="">
       <div class="hero-tag">
-        <div class="dot">🐄</div>
-        <div><b>Desde 1993</b><span>Receita tradicional mineira</span></div>
+        <div class="dot xm-dot"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></div>
+        <div><b>Feito no tacho</b><span>Embrulhado com carinho</span></div>
       </div>
     </div>
   </div>
+  <div class="xm-spark" aria-hidden="true"><i style="left:6%;top:18%;width:14px;height:14px;animation-delay:-1s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:14%;top:70%;width:9px;height:9px;animation-delay:-3s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:38%;top:10%;width:10px;height:10px;animation-delay:-2s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:47%;top:62%;width:7px;height:7px;animation-delay:-4s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:58%;top:24%;width:12px;height:12px;animation-delay:-1.5s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:92%;top:60%;width:10px;height:10px;animation-delay:-2.5s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:97%;top:20%;width:8px;height:8px;animation-delay:-3.5s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:30%;top:88%;width:8px;height:8px;animation-delay:-0.5s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:72%;top:92%;width:11px;height:11px;animation-delay:-2.2s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i></div>
   <svg class="drip" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 0h1440v20c-40 0-50 40-80 40s-30-30-70-30-50 25-90 25-40-35-90-35-60 45-110 45-40-30-90-30-55 20-100 20-50-40-100-40-40 30-90 30-60-25-110-25-50 40-100 40-40-35-90-35-60 25-100 25-45-30-90-30-50 20-90 20S40 20 0 20z"/></svg>
 </section>
 
 <div class="ribbon" aria-hidden="true">
   <div class="ribbon-track">
-    <span>Que seu dia seja doce</span><span>Em dezenas de cidades de Minas Gerais</span><span>Feito em Capelinha, MG</span><span>Desde 1993</span><span>Cremosidade irresistível</span><span>Não fique apenas na vontade</span>
-    <span>Que seu dia seja doce</span><span>Em dezenas de cidades de Minas Gerais</span><span>Feito em Capelinha, MG</span><span>Desde 1993</span><span>Cremosidade irresistível</span><span>Não fique apenas na vontade</span>
+    <span>Feliz Natal</span><span>Que seu Natal seja doce</span><span>Em dezenas de cidades de Minas Gerais</span><span>Feito em Capelinha, MG</span><span>Desde 1993</span><span>Cremosidade irresistível</span><span>Não fique apenas na vontade</span>
+    <span>Feliz Natal</span><span>Que seu Natal seja doce</span><span>Em dezenas de cidades de Minas Gerais</span><span>Feito em Capelinha, MG</span><span>Desde 1993</span><span>Cremosidade irresistível</span><span>Não fique apenas na vontade</span>
   </div>
 </div>
 
@@ -434,6 +498,30 @@ footer{padding:56px 0 36px;color:var(--muted);font-size:.92rem}
         <source src="assets/video/institucional.mp4" type="video/mp4">
         Seu navegador não reproduz vídeos. <a href="https://www.instagram.com/p/CuO5EQzgdDx/">Assista no Instagram</a>.
       </video><button class="vplay" type="button" aria-label="Assistir ao vídeo institucional"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- NATAL -->
+<section id="natal" class="xm">
+  <div class="xm-spark" aria-hidden="true"><i style="left:6%;top:18%;width:14px;height:14px;animation-delay:-1s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:14%;top:70%;width:9px;height:9px;animation-delay:-3s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:38%;top:10%;width:10px;height:10px;animation-delay:-2s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:47%;top:62%;width:7px;height:7px;animation-delay:-4s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:58%;top:24%;width:12px;height:12px;animation-delay:-1.5s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:92%;top:60%;width:10px;height:10px;animation-delay:-2.5s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:97%;top:20%;width:8px;height:8px;animation-delay:-3.5s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:30%;top:88%;width:8px;height:8px;animation-delay:-0.5s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i><i style="left:72%;top:92%;width:11px;height:11px;animation-delay:-2.2s"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></i></div>
+  <div class="container xm-grid">
+    <div class="xm-collage reveal" aria-hidden="true">
+      <figure class="c1"><img class="photo" src="assets/fotos/feragro-6.jpg" alt=""></figure>
+      <figure class="c2"><img class="photo" src="assets/fotos/prod-tablete.jpg" alt=""></figure>
+      <figure class="c3"><img class="photo" src="assets/fotos/doce-queijo-capa.jpg" alt=""></figure>
+      <div class="xm-tag"><small>Para você</small><b>Com carinho,<br>Doces Dubom</b></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow xm-eyebrow">Especial de Natal</span>
+      <h2 class="section-title">Um Natal mais doce, do <em>jeitinho mineiro</em>.</h2>
+      <p class="lead">Doce de leite combina com a ceia, com a sobremesa da família e com aquele presente feito com carinho.</p>
+      <ol class="xm-list">
+        <li><span>01</span><div><b>Na ceia</b>Doce de leite pastoso com queijo minas: a sobremesa mais mineira que existe.</div></li>
+        <li><span>02</span><div><b>No presente</b>Tabletes tradicional, coco e amendoim: uma lembrança que todo mundo ama.</div></li>
+        <li><span>03</span><div><b>Nas cestas</b>Empresas e lojas: monte suas cestas de Natal com Doces Dubom.</div></li>
+      </ol>
+      <a href="https://wa.me/5533991088301?text=Ol%C3%A1!%20Quero%20Doces%20Dubom%20para%20o%20Natal." target="_blank" rel="noopener" class="btn xm-btn">Fazer pedido para o Natal</a>
     </div>
   </div>
 </section>
